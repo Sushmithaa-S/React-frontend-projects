@@ -1,0 +1,54 @@
+.founders-section {
+  padding: 80px 5%;
+  background-color: #f9f9f9;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 2.5rem;
+  color: #002d72;
+  margin-bottom: 50px;
+}
+
+.founders-container {
+  display: flex;
+  justify-content: center;
+  gap: 100px;
+  flex-wrap: wrap;
+}
+
+.founder-card {
+  text-align: center;
+  max-width: 300px;
+}
+
+.circular-frame {
+  width: 100%; /* Fill the card width */
+  max-width: 280px; /* Upper limit on circle size */
+  aspect-ratio: 1 / 1; /* Keep it perfectly square */
+  border: 4px solid #002d72; /* Use the brand blue for the border */
+  border-radius: 50%; /* Make it circular */
+  overflow: hidden; /* Hide anything outside the circle */
+  margin-bottom: 2rem; /* Space below the image */
+  box-shadow: 0 15px 30px rgba(0,0,0,0.1); /* Subtle elevation */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.founder-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.founder-name {
+  font-size: 1.5rem;
+  color: #002d72;
+  margin-bottom: 5px;
+}
+
+.founder-title {
+  color: #666;
+  font-style: italic;
+}

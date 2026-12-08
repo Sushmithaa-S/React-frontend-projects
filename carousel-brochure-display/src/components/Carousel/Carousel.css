@@ -1,0 +1,52 @@
+.carousel-viewport {
+  width: 90%;
+  margin: 0 auto;
+  overflow: hidden;
+  padding: 40px 0;
+}
+
+.carousel-track {
+  display: flex;
+  width: 100%;
+}
+
+.animate-slide {
+  transition: transform 0.7s ease-in-out;
+}
+.close-btn {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  z-index: 999;   /* 🔥 this is the key */
+  font-size: 24px;
+  background: rgba(0,0,0,0.6);
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+}
+
+.close-btn:hover {
+  background: black;
+}
+.carousel-item {
+  flex: 0 0 100%; /* Default Mobile: 1 Card */
+  padding: 0 15px;
+  box-sizing: border-box;
+}
+
+/* Tablet: 2 Cards */
+@media (min-width: 640px) {
+  .carousel-item {
+    flex: 0 0 50%;
+  }
+}
+
+/* Desktop: 3 Cards */
+@media (min-width: 1024px) {
+  .carousel-item {
+    flex: 0 0 33.333%;
+  }
+}

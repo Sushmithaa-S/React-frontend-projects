@@ -1,0 +1,109 @@
+.news-section {
+  padding: 80px 5%;
+  background-color: #fff;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.news-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 60px;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 20px;
+}
+
+.news-main-title {
+  font-size: 3.5rem;
+  color: #002d72;
+  font-weight: 700;
+  margin: 0;
+}
+
+.view-all-btn {
+  background: transparent;
+  color: #002d72;
+  border: 2px solid #00bcd4; /* Teal accent border */
+  padding: 12px 30px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+/* Creating the bracket effect seen in your image 
+.view-all-btn::before, .view-all-btn::after {
+  content: '';
+  position: absolute;
+  width: 10px;
+  height: 100%;
+  border: 2px solid #00bcd4;
+} */
+
+.news-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+.news-card {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.news-date {
+  color: #666;
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+.news-heading {
+  font-size: 1.6rem;
+  color: #002d72;
+  line-height: 1.3;
+  margin: 0;
+  font-weight: 500;
+  min-height: 80px; /* Keeps cards aligned if titles vary in length */
+}
+
+.news-read-more {
+  background: transparent;
+  border: none;
+  color: #002d72;
+  font-weight: 700;
+  font-size: 0.85rem;
+  text-align: left;
+  padding: 0;
+  cursor: pointer;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-top: auto;
+}
+
+.news-read-more:hover {
+  text-decoration: underline;
+}
+
+/* Responsive Layout */
+@media (max-width: 1024px) {
+  .news-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .news-main-title {
+    font-size: 2.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .news-grid {
+    grid-template-columns: 1fr;
+  }
+  .news-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+}

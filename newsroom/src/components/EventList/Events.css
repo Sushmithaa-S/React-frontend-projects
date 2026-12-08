@@ -1,0 +1,134 @@
+.events-section {
+  padding: 80px 10%;
+  background-color: #fff;
+  text-align: center;
+}
+
+.events-header {
+  font-size: 2rem;
+  font-weight: 800;
+  margin-bottom: 30px;
+  color:#002d72;
+  letter-spacing: 2px;
+}
+
+/* Toggle Switch Styling */
+.events-toggle-container {
+  display: inline-flex;
+  border: 1px solid #002d72;
+  margin-bottom: 50px;
+}
+
+.toggle-btn {
+  padding: 12px 40px;
+  background: none;
+  color: #002d72;
+  border: none;
+  font-weight: 700;
+  font-size: 1.1rem;
+  cursor: pointer;
+  text-transform: capitalize;
+  transition: all 0.3s ease;
+}
+
+.toggle-btn.active {
+  background-color: #002d72;
+  color: #fff;
+}
+
+/* Grid Layout */
+.events-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+.event-card {
+  background: #ffffff;
+  border-radius: 8px; /* Slightly rounded corners for a modern feel */
+  overflow: hidden;
+  transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1); /* Smooth "pop" animation */
+  
+  /* Subtle base shadow so the card is visible even without hover */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.event-card:hover {
+  transform: translateY(-8px); /* Lift the card up */
+  
+  /* Deeper, more professional shadow on hover */
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+}
+
+/* Ensure the image wrapper doesn't have borders that distract from the shadow */
+.event-image-wrapper {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+}
+
+.event-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+/* Subtle zoom effect on the image when the card is hovered */
+.event-card:hover .event-img {
+  transform: scale(1.05);
+}
+
+.event-info {
+  padding: 24px;
+  text-align: center;
+  background: #fff;
+}
+/* Status Tags Overlay - Glassmorphism Style */
+.event-status-tag {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  z-index: 5;
+  
+  /* The Translucent Box */
+  background: rgba(255, 255, 255, 0.2); /* Semi-transparent white */
+  backdrop-filter: blur(8px);           /* Frosted glass effect */
+  -webkit-backdrop-filter: blur(8px);
+  
+  padding: 6px 14px;
+  border-radius: 4px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Specific Colors for the Text within the Box */
+.event-status-tag.upcoming {
+  color: #00ff88; /* Vibrant professional green */
+  text-shadow: 0 0 10px rgba(0, 255, 136, 0.3);
+}
+
+.event-status-tag.completed {
+  color: #e0e0e0; /* Clean grey/silver */
+}
+
+/* Ensure the image wrapper handles the overlay correctly */
+.event-image-wrapper {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background-color: #1a1a1a; /* Dark fallback makes glass look better */
+}
+/* Responsiveness */
+@media (max-width: 768px) {
+  .events-grid {
+    grid-template-columns: 1fr;
+  }
+}

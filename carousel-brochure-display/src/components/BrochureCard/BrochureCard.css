@@ -1,0 +1,38 @@
+.brochure-card-container {
+  width: 100%;
+  aspect-ratio: 1 / 1.414; 
+  perspective: 1000px;
+}
+
+.brochure-card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+  transform-style: preserve-3d;
+}
+
+.brochure-card-container:hover .brochure-card-inner {
+  transform: rotateY(180deg);
+}
+
+.brochure-face {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  border: 1px solid #ddd;
+}
+
+.brochure-back {
+  transform: rotateY(180deg);
+}
+
+.brochure-face img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}

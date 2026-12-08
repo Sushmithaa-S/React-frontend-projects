@@ -1,0 +1,53 @@
+.snapshot-section {
+  padding: 80px 5%;
+  background-color: #fff;
+}
+
+.snapshot-grid {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.snapshot-text {
+  flex: 1;
+}
+
+.snapshot-text h2 {
+  font-size: 2.5rem;
+  color: #002d72;
+  margin-bottom: 20px;
+}
+
+.snapshot-text p {
+  line-height: 1.8;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.learn-more-outline {
+  background: transparent;
+  border: 2px solid #002d72;
+  color: #002d72;
+  padding: 10px 25px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.snapshot-image-container {
+  flex: 1;
+}
+
+.snapshot-img {
+  width: 100%;
+  border-radius: 8px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+@media (max-width: 768px) {
+  .snapshot-grid {
+    flex-direction: column;
+  }
+}

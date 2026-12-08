@@ -1,0 +1,106 @@
+.contact-section {
+  padding: 80px 5%;
+  background-color: #fff;
+  border-top: 1px solid #eee;
+}
+
+.contact-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+/* Officials Side */
+.officials-side {
+  flex: 2;
+}
+
+.contact-title, .social-title {
+  color: #002d72;
+  font-size: 1.8rem;
+  margin-bottom: 30px;
+}
+
+.contacts-grid {
+  display: flex;
+  gap: 60px;
+}
+
+.contact-card h3 {
+  color: #333;
+  font-size: 1.2rem;
+  margin-bottom: 5px;
+}
+
+.designation {
+  color: #666;
+  font-size: 0.95rem;
+  font-style: italic;
+  margin-bottom: 15px;
+}
+
+.details a {
+  color: #00bcd4; /* Using your teal accent */
+  text-decoration: none;
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 500;
+}
+
+.details p {
+  color: #444;
+}
+
+/* Social Side */
+.social-side {
+  flex: 1;
+  text-align: center;
+}
+
+.social-icons {
+  display: flex;
+  justify-content:center;
+  gap: 20px;
+}
+
+.social-icons a {
+  color: #002d72;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.social-icons img {
+  width: 40px;
+  height: 40px;
+  display: block;
+  filter: brightness(0) saturate(100%) invert(11%) sepia(58%) orange(0%) saturate(4591%) hue-rotate(211deg) brightness(92%) contrast(110%);
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.social-icons a:hover img {
+  transform: translateY(-3px);
+  filter: brightness(0) saturate(100%) invert(67%) sepia(87%) saturate(386%) hue-rotate(143deg) brightness(91%) contrast(101%);
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .contact-container {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .contacts-grid {
+    flex-direction: column;
+    gap: 30px;
+  }
+  
+  .social-side {
+    text-align: center;
+    margin-top: 40px;
+  }
+  
+  .social-icons {
+    justify-content: center;
+  }
+}
